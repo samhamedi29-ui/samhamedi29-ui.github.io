@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Sam Hamedi: Szene nicht gefunden</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFC02E">
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Sam Display"; src: url("/fonts/sam-display-black.ttf") format("truetype"); font-weight: 900; font-display: swap; }
+@font-face { font-family: "Sam Text"; src: url("/fonts/sam-text-regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Sam Text"; src: url("/fonts/sam-text-semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+* { box-sizing: border-box; }
+html:lang(de) [lang=en], html:lang(en) [lang=de] { display: none !important; }
+body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; align-content: center; justify-items: start; gap: 20px; padding: 32px clamp(20px, 8vw, 120px); font: 400 clamp(17px, 1.8vw, 22px)/1.5 "Sam Text", "Segoe UI", system-ui, sans-serif; color: #14161B; background: #FFC02E; }
+h1 { margin: 0; font: 900 clamp(30px, 7.6vw, 88px)/1.08 "Sam Display", "Arial Black", sans-serif; letter-spacing: -.02em; max-width: 11em; overflow-wrap: break-word; }
+p { margin: 0; max-width: 32em; }
+a { display: inline-flex; align-items: center; min-height: 50px; padding: 0 22px; border-radius: 12px; background: #14161B; color: #fff; font-weight: 600; font-size: 17px; text-decoration: none; }
+a:hover { background: #fff; color: #14161B; }
+a:focus-visible { outline: 3px solid #14161B; outline-offset: 3px; }
+</style>
+<script>
+(function (h) {
+  var kept = '';
+  try { kept = sessionStorage.getItem('sam-lang') || ''; } catch (e) {}
+  h.lang = (kept || (/^de/i.test(navigator.language || '') ? 'de' : 'en')) === 'en' ? 'en' : 'de';
+})(document.documentElement);
+</script>
+</head>
+<body>
+<h1><span lang="de">Diese Szene fiel dem Schnitt zum Opfer.</span><span lang="en">This scene ended up on the cutting room floor.</span></h1>
+<p><span lang="de">Unter dieser Adresse gibt es nichts zu sehen. Der Film läuft nebenan.</span><span lang="en">There is nothing to see at this address. The film is showing next door.</span></p>
+<a href="/"><span lang="de">Zum Film</span><span lang="en">Go to the film</span></a>
+</body>
+</html>

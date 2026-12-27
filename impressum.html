@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Sam Hamedi: Kontakt &amp; Datenschutz</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFC02E">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Sam Display"; src: url("fonts/sam-display-bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Sam Text"; src: url("fonts/sam-text-regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Sam Text"; src: url("fonts/sam-text-semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html:lang(de) [lang=en], html:lang(en) [lang=de] { display: none !important; }
+body { margin: 0; font: 400 17px/1.55 "Sam Text", "Segoe UI", system-ui, sans-serif; color: #14161B; background: #F6F2EA; }
+header { background: #FFC02E; padding: 0 max(20px, (100vw - 720px) / 2) 26px; }
+nav { display: flex; justify-content: space-between; align-items: center; min-height: 64px; margin: 0 -10px; }
+nav a, nav button { min-height: 44px; padding: 0 10px; display: inline-flex; align-items: center; font: 600 16px/1.2 "Sam Text", "Segoe UI", system-ui, sans-serif; color: inherit; background: none; border: 0; border-radius: 10px; cursor: pointer; text-decoration: none; }
+nav a:hover, nav button:hover { text-decoration: underline; text-underline-offset: 4px; }
+main { padding: 8px max(20px, (100vw - 720px) / 2) 64px; overflow-wrap: break-word; }
+h1, h2 { font-family: "Sam Display", "Arial Black", sans-serif; font-weight: 700; line-height: 1.15; letter-spacing: -.015em; margin: 0; }
+h1 { font-size: clamp(25px, 7vw, 44px); padding-top: 10px; }
+h2 { font-size: 20px; margin: 30px 0 6px; }
+p { margin: 0 0 10px; }
+main a { color: inherit; text-underline-offset: 3px; }
+.stand { margin-top: 34px; font-size: 15px; }
+:focus-visible { outline: 3px solid #14161B; outline-offset: 2px; border-radius: 6px; }
+html:not(.js) nav button { display: none; }
+</style>
+<script>
+(function (h) {
+  var q = new URLSearchParams(location.search).get('lang') || location.hash.slice(1), kept = '';
+  try { kept = sessionStorage.getItem('sam-lang') || ''; } catch (e) {}
+  var l = q === 'en' || q === 'de' ? q : kept || (/^de/i.test(navigator.language || '') ? 'de' : 'en');
+  h.lang = l === 'en' ? 'en' : 'de'; h.className = 'js';
+})(document.documentElement);
+</script>
+</head>
+<body>
+<header>
+  <nav>
+    <a id="back" href="./"><span lang="de">Zurück zum Film</span><span lang="en">Back to the film</span></a>
+    <button id="lang" type="button" aria-label="Switch to English" data-aria-label-de="Switch to English" data-aria-label-en="Auf Deutsch umschalten"><span lang="de">EN</span><span lang="en">DE</span></button>
+  </nav>
+  <h1><span lang="de">Kontakt &amp; Datenschutz</span><span lang="en">Contact &amp; privacy</span></h1>
+</header>
+<main>
+  <h2><span lang="de">Wer hinter dieser Website steht</span><span lang="en">Who is behind this website</span></h2>
+  <p>Sam Hamedi</p>
+  <p><a href="mailto:Sam.hamedi29@gmail.com">Sam.hamedi29@gmail.com</a></p>
+
+  <h2><span lang="de">Datenschutz, kurz gesagt</span><span lang="en">Privacy in short</span></h2>
+  <p><span lang="de">Keine Cookies, keine Besucherzählung, nichts wird von anderen Anbietern nachgeladen. Fotos, Videos und Schriften liegen auf dieser Website selbst.</span><span lang="en">No cookies, no visitor statistics, nothing loaded from other providers. Photos, videos and fonts are stored on this website itself.</span></p>
+
+  <h2><span lang="de">Aufruf der Seite</span><span lang="en">Opening the site</span></h2>
+  <p><span lang="de">Die Website liegt bei GitHub Pages, einem Dienst von GitHub (GitHub B.V., Amsterdam, und GitHub, Inc., San Francisco). Beim Aufruf überträgt der Browser technische Daten, darunter die IP-Adresse. GitHub protokolliert die IP-Adresse aus Sicherheitsgründen. Ich habe keinen Zugriff auf diese Protokolle.</span><span lang="en">The website is hosted on GitHub Pages, a service of GitHub (GitHub B.V., Amsterdam, and GitHub, Inc., San Francisco). When the site is opened, the browser sends technical data, including the IP address. GitHub logs the IP address for security purposes. I have no access to these logs.</span></p>
+  <p><span lang="de">Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse besteht darin, die Seite sicher und zuverlässig auszuliefern. Dabei können Daten in die USA gelangen. Nach eigenen Angaben ist GitHub nach dem EU-US Data Privacy Framework zertifiziert und nutzt die Standardvertragsklauseln der EU-Kommission.</span><span lang="en">The legal basis is Art. 6(1)(f) GDPR. The legitimate interest is to deliver the site safely and reliably. Data may be transferred to the USA. According to GitHub, it is certified under the EU-U.S. Data Privacy Framework and uses the European Commission’s standard contractual clauses.</span> <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener"><span lang="de">Datenschutzerklärung von GitHub (Englisch)</span><span lang="en">GitHub’s privacy statement</span></a></p>
+
+  <h2><span lang="de">Im Browser gespeichert</span><span lang="en">Stored in the browser</span></h2>
+  <p><span lang="de">Nur die gewählte Sprache, und nur bis der Tab geschlossen wird. Sie verlässt das Gerät nicht (§ 25 Abs. 2 Nr. 2 TDDDG).</span><span lang="en">Only the chosen language, and only until the tab is closed. It never leaves the device (section 25(2) no. 2 TDDDG).</span></p>
+
+  <h2><span lang="de">Links nach draußen</span><span lang="en">Links to other sites</span></h2>
+  <p><span lang="de">LinkedIn, Instagram, TikTok, YouTube und CollectAirs öffnen sich erst nach einem Klick. Ab dann gelten deren Regeln.</span><span lang="en">LinkedIn, Instagram, TikTok, YouTube and CollectAirs only open after a click. From then on their rules apply.</span></p>
+
+  <h2><span lang="de">E-Mails</span><span lang="en">Emails</span></h2>
+  <p><span lang="de">Adresse und Inhalt einer Nachricht nutze ich nur, um zu antworten (Art. 6 Abs. 1 lit. f DSGVO, bei beruflichen Anfragen lit. b). Das Postfach liegt bei Google (Gmail). Nachrichten bleiben nur so lange gespeichert, wie sie gebraucht werden.</span><span lang="en">I use the address and content of a message only to reply (Art. 6(1)(f) GDPR, for professional enquiries (b)). The mailbox is hosted by Google (Gmail). Messages are kept only as long as they are needed.</span></p>
+
+  <h2><span lang="de">Rechte</span><span lang="en">Rights</span></h2>
+  <p><span lang="de">Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit (Art. 15 bis 20 DSGVO): Dafür genügt eine E-Mail.</span><span lang="en">Access, correction, deletion, restriction and data portability (Art. 15 to 20 GDPR): an email is enough.</span></p>
+  <p><b><span lang="de">Widerspruch:</span><span lang="en">Objection:</span></b> <span lang="de">Gegen eine Verarbeitung auf Grundlage berechtigter Interessen ist jederzeit Widerspruch möglich, aus Gründen der eigenen besonderen Situation (Art. 21 DSGVO).</span><span lang="en">Anyone can object at any time to processing based on legitimate interests, on grounds relating to their particular situation (Art. 21 GDPR).</span></p>
+  <p><span lang="de">Beschwerden nimmt jede Datenschutz-Aufsichtsbehörde entgegen, in Sachsen-Anhalt die oder der Landesbeauftragte für den Datenschutz.</span><span lang="en">Complaints can be made to any data protection authority, in Saxony-Anhalt to the state commissioner for data protection.</span></p>
+
+  <h2><span lang="de">Spielszenen und Schriften</span><span lang="en">Game clips and fonts</span></h2>
+  <p><span lang="de">Die kurzen, stummen Spielszenen stammen aus meinen eigenen Runden in PUBG: BATTLEGROUNDS (KRAFTON) und Call of Duty (Activision). Diese Website ist privat und hat mit den beiden Firmen nichts zu tun.</span><span lang="en">The short, silent game clips come from my own rounds of PUBG: BATTLEGROUNDS (KRAFTON) and Call of Duty (Activision). This website is private and has no connection to either company.</span></p>
+  <p><span lang="de">Die Schriften beruhen auf Unbounded und IBM Plex Sans und stehen unter der</span><span lang="en">The fonts are based on Unbounded and IBM Plex Sans and are licensed under the</span> <a href="https://openfontlicense.org" target="_blank" rel="noopener">SIL Open Font License</a>.</p>
+
+  <p class="stand"><span lang="de">Stand: Dezember 2026</span><span lang="en">Last updated: December 2026</span></p>
+</main>
+<script>
+(function () {
+  var h = document.documentElement, b = document.getElementById('lang'), back = document.getElementById('back');
+  function label() { b.setAttribute('aria-label', b.getAttribute('data-aria-label-' + h.lang)); }
+  label();
+  b.onclick = function () { h.lang = h.lang === 'de' ? 'en' : 'de'; label(); try { sessionStorage.setItem('sam-lang', h.lang); } catch (e) {} };
+  /* from the film: back to the same second, not to the beginning */
+  back.onclick = function (e) { if (history.length > 1 && document.referrer && new URL(document.referrer).origin === location.origin) { e.preventDefault(); history.back(); } };
+})();
+</script>
+</body>
+</html>
